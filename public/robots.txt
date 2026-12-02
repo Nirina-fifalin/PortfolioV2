@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nirina-fifalin.github.io/PortfolioV2/sitemap.xml

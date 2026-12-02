@@ -30,7 +30,7 @@ export function Footer() {
             GitHub
           </a>
           <span className="w-1.5 h-1.5 bg-gray-300 rounded-full" />
-          <a href="#" className="text-gray-400 hover:text-brand-dark transition-colors font-medium">
+          <a href="https://www.linkedin.com/in/nirina-fifaliana-andriniaina-b784b229a" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-brand-dark transition-colors font-medium">
             LinkedIn
           </a>
         </div>
